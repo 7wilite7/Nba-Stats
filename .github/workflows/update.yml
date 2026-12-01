@@ -1,8 +1,8 @@
 name: update-nba
 on:
   schedule:
-    # GitHub often starts scheduled runs 5-60+ minutes late, so there are four chances; the first one
-    # that starts between 07:00 and 12:59 UK does the day's update and the rest skip.
+    # GitHub often starts scheduled runs late (since 25 Nov 2026: 8-13 hours late), so there are four chances;
+    # the first one that starts from 07:00 UK onwards does the day's update and the rest skip.
     - cron: "0 7 * * *"
     - cron: "0 8 * * *"
     - cron: "0 9 * * *"
@@ -19,14 +19,17 @@ jobs:
     timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - name: Run the schedule once a day, the first time it starts between 07:00 and 12:59 UK
+      - name: Run the schedule once a day, the first time it starts from 07:00 UK onwards
         if: github.event_name == 'schedule'
         run: |
           h=$(TZ=Europe/London date +%H); today=$(TZ=Europe/London date +%F)
           last=$(cat data/main_update_date.txt 2>/dev/null || echo none)
-          if [ "$h" -lt 7 ] || [ "$h" -gt 12 ]; then echo "SKIP=1" >> $GITHUB_ENV; echo "UK hour $h is outside 07-12, skipping";
+          if [ "$h" -lt 7 ]; then echo "SKIP=1" >> $GITHUB_ENV; echo "UK hour $h is before 07:00, skipping";
           elif [ "$last" = "$today" ]; then echo "SKIP=1" >> $GITHUB_ENV; echo "Today's update already done";
-          else echo "Running today's update (UK $h:xx)"; fi
+          else
+            [ "$h" -gt 12 ] && echo "::warning::GitHub started the daily update late (UK $h:xx)"
+            echo "Running today's update (UK $h:xx)"
+          fi
       - uses: actions/setup-python@v5
         if: env.SKIP != '1'
         with: {python-version: "3.12"}
