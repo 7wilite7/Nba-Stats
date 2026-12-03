@@ -1,32 +1,4 @@
-rosters: 30 teams, 531 players
-injury report entries: 108
-official injury report: Injury-Report_2026-12-03_03_15AM.pdf 31 players
+injury report entries: 105
+official injury report: Injury-Report_2026-12-03_04_00PM.pdf 31 players
 ESPN schedule entries: 353
-new ESPN box scores: 11
-Basketball Reference 2026-12-01: 8 games
-WARN 2026-12-02: B-Ref list page missing 11 finished games; fetching them directly
-WARN box 202612020ATL HTTP Error 404: Not Found
-WARN box 202612020BOS HTTP Error 404: Not Found
-WARN box 202612020DAL HTTP Error 404: Not Found
-WARN box 202612020DET HTTP Error 404: Not Found
-WARN box 202612020LAC HTTP Error 404: Not Found
-WARN box 202612020MIL HTTP Error 404: Not Found
-WARN box 202612020NOP HTTP Error 404: Not Found
-WARN box 202612020OKC HTTP Error 404: Not Found
-WARN box 202612020PHI HTTP Error 404: Not Found
-WARN box 202612020PHO HTTP Error 404: Not Found
-WARN box 202612020SAS HTTP Error 404: Not Found
-filled 202612020ATL from ESPN (Basketball Reference not posted yet)
-filled 202612020BOS from ESPN (Basketball Reference not posted yet)
-filled 202612020DAL from ESPN (Basketball Reference not posted yet)
-filled 202612020DET from ESPN (Basketball Reference not posted yet)
-filled 202612020LAC from ESPN (Basketball Reference not posted yet)
-filled 202612020MIL from ESPN (Basketball Reference not posted yet)
-filled 202612020NOP from ESPN (Basketball Reference not posted yet)
-filled 202612020OKC from ESPN (Basketball Reference not posted yet)
-filled 202612020PHI from ESPN (Basketball Reference not posted yet)
-filled 202612020PHO from ESPN (Basketball Reference not posted yet)
-filled 202612020SAS from ESPN (Basketball Reference not posted yet)
-Basketball Reference 2026-12-02: 11 games
-new or changed box scores: 19
-Basketball Reference rosters: 7 teams refreshed, 1 player pages read (0 left)
+all finished games loaded
