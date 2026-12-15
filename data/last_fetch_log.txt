@@ -1,23 +1,32 @@
-injury report entries: 96
-official injury report: Injury-Report_2026-12-14_04_00AM.pdf 73 players
-ESPN schedule entries: 435
-finished games not loaded yet: 6 - fetching box scores
-new ESPN box scores: 6
-WARN 2026-12-11: B-Ref list page missing 1 finished games; fetching them directly
-Basketball Reference 2026-12-11: 1 games
-Basketball Reference 2026-12-12: 8 games
-WARN 2026-12-13: B-Ref list page missing 6 finished games; fetching them directly
-WARN box 202612130BRK HTTP Error 404: Not Found
-WARN box 202612130CHI HTTP Error 404: Not Found
-WARN box 202612130IND HTTP Error 404: Not Found
-WARN box 202612130OKC HTTP Error 404: Not Found
-WARN box 202612130SAC HTTP Error 404: Not Found
-WARN box 202612130SAS HTTP Error 404: Not Found
-filled 202612130BRK from ESPN (Basketball Reference not posted yet)
-filled 202612130CHI from ESPN (Basketball Reference not posted yet)
-filled 202612130IND from ESPN (Basketball Reference not posted yet)
-filled 202612130OKC from ESPN (Basketball Reference not posted yet)
-filled 202612130SAC from ESPN (Basketball Reference not posted yet)
-filled 202612130SAS from ESPN (Basketball Reference not posted yet)
+rosters: 30 teams, 530 players
+injury report entries: 94
+official injury report: Injury-Report_2026-12-15_02_15AM.pdf 18 players
+ESPN schedule entries: 438
+new ESPN box scores: 11
 Basketball Reference 2026-12-13: 6 games
-new or changed box scores: 6
+WARN 2026-12-14: B-Ref list page missing 11 finished games; fetching them directly
+WARN box 202612140BOS HTTP Error 404: Not Found
+WARN box 202612140CHI HTTP Error 404: Not Found
+WARN box 202612140CHO HTTP Error 404: Not Found
+WARN box 202612140DAL HTTP Error 404: Not Found
+WARN box 202612140DET HTTP Error 404: Not Found
+WARN box 202612140HOU HTTP Error 404: Not Found
+WARN box 202612140LAL HTTP Error 404: Not Found
+WARN box 202612140MEM HTTP Error 404: Not Found
+WARN box 202612140ORL HTTP Error 404: Not Found
+WARN box 202612140PHO HTTP Error 404: Not Found
+WARN box 202612140UTA HTTP Error 404: Not Found
+filled 202612140BOS from ESPN (Basketball Reference not posted yet)
+filled 202612140CHI from ESPN (Basketball Reference not posted yet)
+filled 202612140CHO from ESPN (Basketball Reference not posted yet)
+filled 202612140DAL from ESPN (Basketball Reference not posted yet)
+filled 202612140DET from ESPN (Basketball Reference not posted yet)
+filled 202612140HOU from ESPN (Basketball Reference not posted yet)
+filled 202612140LAL from ESPN (Basketball Reference not posted yet)
+filled 202612140MEM from ESPN (Basketball Reference not posted yet)
+filled 202612140ORL from ESPN (Basketball Reference not posted yet)
+filled 202612140PHO from ESPN (Basketball Reference not posted yet)
+filled 202612140UTA from ESPN (Basketball Reference not posted yet)
+Basketball Reference 2026-12-14: 11 games
+new or changed box scores: 17
+Basketball Reference rosters: 30 teams refreshed, 1 player pages read (0 left)
