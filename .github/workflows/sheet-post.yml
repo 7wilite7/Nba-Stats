@@ -1,0 +1,28 @@
+name: stat-sheet-post
+on:
+  schedule:
+    - cron: "50 15,16,17,18,19 * * *"   # 15:50-19:50 UTC (covers BST too); posts once per slate at 20:00 UK (or 2h before an earlier first tip)
+  workflow_dispatch:
+    inputs:
+      force: {description: "Post now even if not due / already posted", type: boolean, default: false}
+permissions: {contents: write}
+concurrency: {group: update-nba, cancel-in-progress: false}
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q matplotlib
+      - name: Build tonight's PDF and post it to Discord (@everyone NBA STAT SHEETS)
+        env: {DISCORD_WEBHOOK_STATSHEETS: "${{ secrets.DISCORD_WEBHOOK_STATSHEETS }}"}
+        run: python scripts/sheet_post.py ${{ inputs.force && '--force' || '' }}
+      - name: Commit posted marker
+        run: |
+          if [ -z "$(git status --porcelain -- data/sheet_posted.txt)" ]; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/sheet_posted.txt && git commit -qm "stat sheet posted $(TZ=Europe/London date '+%Y-%m-%d %H:%M')"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep 10; done; exit 1
