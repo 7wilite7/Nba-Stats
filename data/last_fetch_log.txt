@@ -1,35 +1,9 @@
-injury report entries: 101
-official injury report: Injury-Report_2026-12-17_04_30AM.pdf 19 players
+rosters: 30 teams, 530 players
+injury report entries: 102
+official injury report: Injury-Report_2026-12-17_08_45AM.pdf 19 players
 ESPN schedule entries: 453
-finished games not loaded yet: 13 - fetching box scores
-new ESPN box scores: 9
+new ESPN box scores: 0
 Basketball Reference 2026-12-15: 2 games
-WARN 2026-12-16: B-Ref list page missing 13 finished games; fetching them directly
-WARN box 202612160BOS HTTP Error 404: Not Found
-WARN box 202612160BRK HTTP Error 404: Not Found
-WARN box 202612160CHI HTTP Error 404: Not Found
-WARN box 202612160CHO HTTP Error 404: Not Found
-WARN box 202612160DET HTTP Error 404: Not Found
-WARN box 202612160HOU HTTP Error 404: Not Found
-WARN box 202612160IND HTTP Error 404: Not Found
-WARN box 202612160MEM HTTP Error 404: Not Found
-WARN box 202612160MIN HTTP Error 404: Not Found
-WARN box 202612160NOP HTTP Error 404: Not Found
-WARN box 202612160OKC HTTP Error 404: Not Found
-WARN box 202612160ORL HTTP Error 404: Not Found
-WARN box 202612160TOR HTTP Error 404: Not Found
-filled 202612160BOS from ESPN (Basketball Reference not posted yet)
-filled 202612160BRK from ESPN (Basketball Reference not posted yet)
-filled 202612160CHI from ESPN (Basketball Reference not posted yet)
-filled 202612160CHO from ESPN (Basketball Reference not posted yet)
-filled 202612160DET from ESPN (Basketball Reference not posted yet)
-filled 202612160HOU from ESPN (Basketball Reference not posted yet)
-filled 202612160IND from ESPN (Basketball Reference not posted yet)
-filled 202612160MEM from ESPN (Basketball Reference not posted yet)
-filled 202612160MIN from ESPN (Basketball Reference not posted yet)
-filled 202612160NOP from ESPN (Basketball Reference not posted yet)
-filled 202612160OKC from ESPN (Basketball Reference not posted yet)
-filled 202612160ORL from ESPN (Basketball Reference not posted yet)
-filled 202612160TOR from ESPN (Basketball Reference not posted yet)
 Basketball Reference 2026-12-16: 13 games
-new or changed box scores: 13
+new or changed box scores: 14
+Basketball Reference rosters: 12 teams refreshed, 1 player pages read (0 left)
