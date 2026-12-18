@@ -1,4 +1,4 @@
-injury report entries: 113
-official injury report: Injury-Report_2026-12-17_05_30PM.pdf 129 players
+injury report entries: 109
+official injury report: Injury-Report_2026-12-17_09_00PM.pdf 161 players
 ESPN schedule entries: 453
 all finished games loaded
