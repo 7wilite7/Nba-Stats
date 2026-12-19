@@ -1,4 +1,33 @@
 injury report entries: 116
-official injury report: Injury-Report_2026-12-18_08_45PM.pdf 164 players
-ESPN schedule entries: 458
-all finished games loaded
+official injury report: Injury-Report_2026-12-19_02_30AM.pdf 26 players
+ESPN schedule entries: 466
+finished games not loaded yet: 12 - fetching box scores
+new ESPN box scores: 12
+Basketball Reference 2026-12-17: 3 games
+WARN 2026-12-18: B-Ref list page missing 12 finished games; fetching them directly
+WARN box 202612180BOS HTTP Error 404: Not Found
+WARN box 202612180BRK HTTP Error 404: Not Found
+WARN box 202612180CHO HTTP Error 404: Not Found
+WARN box 202612180DET HTTP Error 404: Not Found
+WARN box 202612180MEM HTTP Error 404: Not Found
+WARN box 202612180MIA HTTP Error 404: Not Found
+WARN box 202612180MIL HTTP Error 404: Not Found
+WARN box 202612180MIN HTTP Error 404: Not Found
+WARN box 202612180NOP HTTP Error 404: Not Found
+WARN box 202612180SAS HTTP Error 404: Not Found
+WARN box 202612180TOR HTTP Error 404: Not Found
+WARN box 202612180WAS HTTP Error 404: Not Found
+filled 202612180BOS from ESPN (Basketball Reference not posted yet)
+filled 202612180BRK from ESPN (Basketball Reference not posted yet)
+filled 202612180CHO from ESPN (Basketball Reference not posted yet)
+filled 202612180DET from ESPN (Basketball Reference not posted yet)
+filled 202612180MEM from ESPN (Basketball Reference not posted yet)
+filled 202612180MIA from ESPN (Basketball Reference not posted yet)
+filled 202612180MIL from ESPN (Basketball Reference not posted yet)
+filled 202612180MIN from ESPN (Basketball Reference not posted yet)
+filled 202612180NOP from ESPN (Basketball Reference not posted yet)
+filled 202612180SAS from ESPN (Basketball Reference not posted yet)
+filled 202612180TOR from ESPN (Basketball Reference not posted yet)
+filled 202612180WAS from ESPN (Basketball Reference not posted yet)
+Basketball Reference 2026-12-18: 12 games
+new or changed box scores: 12
