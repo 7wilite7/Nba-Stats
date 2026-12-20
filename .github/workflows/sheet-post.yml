@@ -1,12 +1,16 @@
 name: stat-sheet-post
 on:
   schedule:
-    - cron: "50 15,16,17,18,19 * * *"   # 15:50-19:50 UTC (covers BST too); posts once per slate at 20:00 UK (or 2h before an earlier first tip)
+    # Runs every 15 min, 15:50-21:35 UTC, so a skipped or delayed GitHub run doesn't miss the slot.
+    # Posts once per slate at 20:00 UK (or 2h before an earlier first tip); never after the first tip.
+    - cron: "50 15 * * *"
+    - cron: "5,20,35,50 16-20 * * *"
+    - cron: "5,20,35 21 * * *"
   workflow_dispatch:
     inputs:
       force: {description: "Post now even if not due / already posted", type: boolean, default: false}
 permissions: {contents: write}
-concurrency: {group: update-nba, cancel-in-progress: false}
+concurrency: {group: sheet-post, cancel-in-progress: false}  # own group, so frequent runs never bump a pending data update
 jobs:
   post:
     runs-on: ubuntu-latest
@@ -25,4 +29,4 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/sheet_posted.txt && git commit -qm "stat sheet posted $(TZ=Europe/London date '+%Y-%m-%d %H:%M')"
-          for i in 1 2 3 4 5; do git pull -q --rebase origin main && git push -q && exit 0; sleep 10; done; exit 1
+          for i in $(seq 1 12); do git pull -q --rebase origin main && git push -q && exit 0; sleep 30; done; exit 1
