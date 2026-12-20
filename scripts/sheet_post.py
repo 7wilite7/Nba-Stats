@@ -61,6 +61,8 @@ def main():
         print("Already posted"); return
     if now < when - dt.timedelta(minutes=EARLY) and not force:
         print("Not due yet"); return
+    if now >= first and not force:
+        print("First game has started; not posting"); return
     prev = (dt.date.fromisoformat(d) - dt.timedelta(days=1)).isoformat()
     out = os.path.join("out", "sheet", d); os.makedirs(out, exist_ok=True)
     subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), "night_pdf.py"), d, out, prev], check=True)
