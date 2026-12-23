@@ -1,9 +1,4 @@
-rosters: 30 teams, 530 players
-injury report entries: 117
-official injury report: Injury-Report_2026-12-23_09_15AM.pdf 110 players
+injury report entries: 124
+official injury report: Injury-Report_2026-12-23_02_45PM.pdf 137 players
 ESPN schedule entries: 497
-new ESPN box scores: 0
-Basketball Reference 2026-12-21: 10 games
-Basketball Reference 2026-12-22: 3 games
-new or changed box scores: 3
-Basketball Reference rosters: 12 teams refreshed, 0 player pages read (0 left)
+all finished games loaded
