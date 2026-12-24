@@ -1,38 +1,17 @@
-https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-09_08_30AM.pdf
-Injury Report: 12/09/26 08:30 AM
+https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-24_01_30AM.pdf
+Injury Report: 12/24/26 01:30 AM
 GameDate GameTime Matchup Team PlayerName CurrentStatus Reason
-12/10/2026 07:00(ET) CHI@ORL ChicagoBulls NOTYETSUBMITTED
-OrlandoMagic NOTYETSUBMITTED
-DET@PHI DetroitPistons NOTYETSUBMITTED
-Philadelphia76ers NOTYETSUBMITTED
-IND@WAS IndianaPacers NOTYETSUBMITTED
-WashingtonWizards NOTYETSUBMITTED
-NYK@CHA NewYorkKnicks NOTYETSUBMITTED
-CharlotteHornets NOTYETSUBMITTED
-07:30(ET) CLE@MIA ClevelandCavaliers NOTYETSUBMITTED
-MiamiHeat NOTYETSUBMITTED
-NOP@BKN NewOrleansPelicans NOTYETSUBMITTED
-BrooklynNets NOTYETSUBMITTED
-08:00(ET) POR@DAL PortlandTrailBlazers NOTYETSUBMITTED
-DallasMavericks NOTYETSUBMITTED
-TOR@MIL TorontoRaptors NOTYETSUBMITTED
-MilwaukeeBucks NOTYETSUBMITTED
-09:00(ET) OKC@PHX OklahomaCityThunder NOTYETSUBMITTED
-Page1of2
-=====
-["Injury", "Report:", "12/09/26", "08:30", "AM", "GameDate", "GameTime", "Matchup", "Team", "PlayerName", "CurrentStatus", "Reason", "12/10/2026", "07:00(ET)", "CHI@ORL", "ChicagoBulls", "NOTYETSUBMITTED", "OrlandoMagic", "NOTYETSUBMITTED", "DET@PHI", "DetroitPistons", "NOTYETSUBMITTED", "Philadelphia76ers", "NOTYETSUBMITTED", "IND@WAS", "IndianaPacers", "NOTYETSUBMITTED", "WashingtonWizards", "NOTYETSUBMITTED", "NYK@CHA", "NewYorkKnicks", "NOTYETSUBMITTED", "CharlotteHornets", "NOTYETSUBMITTED", "07:30(ET)", "CLE@MIA", "ClevelandCavaliers", "NOTYETSUBMITTED", "MiamiHeat", "NOTYETSUBMITTED", "NOP@BKN", "NewOrleansPelicans", "NOTYETSUBMITTED", "BrooklynNets", "NOTYETSUBMITTED", "08:00(ET)", "POR@DAL", "PortlandTrailBlazers", "NOTYETSUBMITTED", "DallasMavericks", "NOTYETSUBMITTED", "TOR@MIL", "TorontoRaptors", "NOTYETSUBMITTED", "MilwaukeeBucks", "NOTYETSUBMITTED", "09:00(ET)", "OKC@PHX", "OklahomaCityThunder", "NOTYETSUBMITTED", "Page1of2"]
-=====
-Injury Report: 12/09/26 08:30 AM
-PhoenixSuns NOTYETSUBMITTED
-10:00(ET) DEN@GSW DenverNuggets NOTYETSUBMITTED
-GoldenStateWarriors NOTYETSUBMITTED
-MIN@SAC MinnesotaTimberwolves NOTYETSUBMITTED
-SacramentoKings NOTYETSUBMITTED
-UTA@LAL UtahJazz NOTYETSUBMITTED
+12/25/2026 02:30(ET) MIA@BOS MiamiHeat NOTYETSUBMITTED
+BostonCeltics NOTYETSUBMITTED
+05:00(ET) PHI@LAL Philadelphia76ers NOTYETSUBMITTED
 LosAngelesLakers NOTYETSUBMITTED
-10:30(ET) HOU@LAC HoustonRockets NOTYETSUBMITTED
-LAClippers NOTYETSUBMITTED
-Page2of2
+08:00(ET) OKC@MIN OklahomaCityThunder NOTYETSUBMITTED
+MinnesotaTimberwolves NOTYETSUBMITTED
+10:30(ET) DEN@GSW DenverNuggets NOTYETSUBMITTED
+GoldenStateWarriors NOTYETSUBMITTED
+12:00(ET) SAS@NYK SanAntonioSpurs NOTYETSUBMITTED
+NewYorkKnicks NOTYETSUBMITTED
+Page1of1
 =====
-["Injury", "Report:", "12/09/26", "08:30", "AM", "PhoenixSuns", "NOTYETSUBMITTED", "10:00(ET)", "DEN@GSW", "DenverNuggets", "NOTYETSUBMITTED", "GoldenStateWarriors", "NOTYETSUBMITTED", "MIN@SAC", "MinnesotaTimberwolves", "NOTYETSUBMITTED", "SacramentoKings", "NOTYETSUBMITTED", "UTA@LAL", "UtahJazz", "NOTYETSUBMITTED", "LosAngelesLakers", "NOTYETSUBMITTED", "10:30(ET)", "HOU@LAC", "HoustonRockets", "NOTYETSUBMITTED", "LAClippers", "NOTYETSUBMITTED", "Page2of2"]
+["Injury", "Report:", "12/24/26", "01:30", "AM", "GameDate", "GameTime", "Matchup", "Team", "PlayerName", "CurrentStatus", "Reason", "12/25/2026", "02:30(ET)", "MIA@BOS", "MiamiHeat", "NOTYETSUBMITTED", "BostonCeltics", "NOTYETSUBMITTED", "05:00(ET)", "PHI@LAL", "Philadelphia76ers", "NOTYETSUBMITTED", "LosAngelesLakers", "NOTYETSUBMITTED", "08:00(ET)", "OKC@MIN", "OklahomaCityThunder", "NOTYETSUBMITTED", "MinnesotaTimberwolves", "NOTYETSUBMITTED", "10:30(ET)", "DEN@GSW", "DenverNuggets", "NOTYETSUBMITTED", "GoldenStateWarriors", "NOTYETSUBMITTED", "12:00(ET)", "SAS@NYK", "SanAntonioSpurs", "NOTYETSUBMITTED", "NewYorkKnicks", "NOTYETSUBMITTED", "Page1of1"]
 =====
