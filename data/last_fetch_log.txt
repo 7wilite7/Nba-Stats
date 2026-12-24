@@ -1,39 +1,9 @@
+rosters: 30 teams, 530 players
 injury report entries: 108
-official report lists no players for upcoming games yet: Injury-Report_2026-12-24_01_30AM.pdf
+official report lists no players for upcoming games yet: Injury-Report_2026-12-24_09_15AM.pdf
 ESPN schedule entries: 506
-finished games not loaded yet: 15 - fetching box scores
-new ESPN box scores: 15
+new ESPN box scores: 0
 Basketball Reference 2026-12-22: 3 games
-WARN 2026-12-23: B-Ref list page missing 15 finished games; fetching them directly
-WARN box 202612230ATL HTTP Error 404: Not Found
-WARN box 202612230BOS HTTP Error 404: Not Found
-WARN box 202612230BRK HTTP Error 404: Not Found
-WARN box 202612230LAC HTTP Error 404: Not Found
-WARN box 202612230LAL HTTP Error 404: Not Found
-WARN box 202612230MEM HTTP Error 404: Not Found
-WARN box 202612230MIA HTTP Error 404: Not Found
-WARN box 202612230MIL HTTP Error 404: Not Found
-WARN box 202612230NOP HTTP Error 404: Not Found
-WARN box 202612230NYK HTTP Error 404: Not Found
-WARN box 202612230ORL HTTP Error 404: Not Found
-WARN box 202612230PHI HTTP Error 404: Not Found
-WARN box 202612230PHO HTTP Error 404: Not Found
-WARN box 202612230SAC HTTP Error 404: Not Found
-WARN box 202612230WAS HTTP Error 404: Not Found
-filled 202612230ATL from ESPN (Basketball Reference not posted yet)
-filled 202612230BOS from ESPN (Basketball Reference not posted yet)
-filled 202612230BRK from ESPN (Basketball Reference not posted yet)
-filled 202612230LAC from ESPN (Basketball Reference not posted yet)
-filled 202612230LAL from ESPN (Basketball Reference not posted yet)
-filled 202612230MEM from ESPN (Basketball Reference not posted yet)
-filled 202612230MIA from ESPN (Basketball Reference not posted yet)
-filled 202612230MIL from ESPN (Basketball Reference not posted yet)
-filled 202612230NOP from ESPN (Basketball Reference not posted yet)
-filled 202612230NYK from ESPN (Basketball Reference not posted yet)
-filled 202612230ORL from ESPN (Basketball Reference not posted yet)
-filled 202612230PHI from ESPN (Basketball Reference not posted yet)
-filled 202612230PHO from ESPN (Basketball Reference not posted yet)
-filled 202612230SAC from ESPN (Basketball Reference not posted yet)
-filled 202612230WAS from ESPN (Basketball Reference not posted yet)
 Basketball Reference 2026-12-23: 15 games
 new or changed box scores: 15
+Basketball Reference rosters: 13 teams refreshed, 0 player pages read (0 left)
