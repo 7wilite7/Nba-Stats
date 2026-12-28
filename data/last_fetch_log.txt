@@ -1,8 +1,8 @@
-injury report entries: 115
-official injury report: Injury-Report_2026-12-27_09_30PM.pdf 144 players
-ESPN schedule entries: 530
-finished games not loaded yet: 8 - fetching box scores
-new ESPN box scores: 8
-Basketball Reference 2026-12-25: 5 games
+injury report entries: 119
+official injury report: Injury-Report_2026-12-28_06_00AM.pdf 15 players
+ESPN schedule entries: 536
+finished games not loaded yet: 12 - fetching box scores
+new ESPN box scores: 4
 Basketball Reference 2026-12-26: 8 games
-new or changed box scores: 0
+Basketball Reference 2026-12-27: 12 games
+new or changed box scores: 12
