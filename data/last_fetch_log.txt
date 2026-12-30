@@ -1,4 +1,27 @@
-injury report entries: 106
-official injury report: Injury-Report_2026-12-29_09_00PM.pdf 141 players
-ESPN schedule entries: 545
-all finished games loaded
+injury report entries: 104
+official injury report: Injury-Report_2026-12-30_04_45AM.pdf 42 players
+ESPN schedule entries: 550
+finished games not loaded yet: 9 - fetching box scores
+new ESPN box scores: 9
+Basketball Reference 2026-12-28: 4 games
+WARN 2026-12-29: B-Ref list page missing 9 finished games; fetching them directly
+WARN box 202612290ATL HTTP Error 404: Not Found
+WARN box 202612290CHO HTTP Error 404: Not Found
+WARN box 202612290DAL HTTP Error 404: Not Found
+WARN box 202612290IND HTTP Error 404: Not Found
+WARN box 202612290LAL HTTP Error 404: Not Found
+WARN box 202612290MEM HTTP Error 404: Not Found
+WARN box 202612290OKC HTTP Error 404: Not Found
+WARN box 202612290POR HTTP Error 404: Not Found
+WARN box 202612290SAC HTTP Error 404: Not Found
+filled 202612290ATL from ESPN (Basketball Reference not posted yet)
+filled 202612290CHO from ESPN (Basketball Reference not posted yet)
+filled 202612290DAL from ESPN (Basketball Reference not posted yet)
+filled 202612290IND from ESPN (Basketball Reference not posted yet)
+filled 202612290LAL from ESPN (Basketball Reference not posted yet)
+filled 202612290MEM from ESPN (Basketball Reference not posted yet)
+filled 202612290OKC from ESPN (Basketball Reference not posted yet)
+filled 202612290POR from ESPN (Basketball Reference not posted yet)
+filled 202612290SAC from ESPN (Basketball Reference not posted yet)
+Basketball Reference 2026-12-29: 9 games
+new or changed box scores: 9
