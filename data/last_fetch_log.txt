@@ -1,8 +1,21 @@
-injury report entries: 131
-official injury report: Injury-Report_2027-01-01_09_00PM.pdf 153 players
-ESPN schedule entries: 570
-finished games not loaded yet: 1 - fetching box scores
-new ESPN box scores: 1
-Basketball Reference 2026-12-30: 6 games
+injury report entries: 132
+official injury report: Injury-Report_2027-01-02_04_15AM.pdf 86 players
+ESPN schedule entries: 576
+finished games not loaded yet: 6 - fetching box scores
+new ESPN box scores: 5
 Basketball Reference 2026-12-31: 9 games
-new or changed box scores: 0
+WARN 2027-01-01: B-Ref list page missing 6 finished games; fetching them directly
+WARN box 202701010DET HTTP Error 404: Not Found
+WARN box 202701010HOU HTTP Error 404: Not Found
+WARN box 202701010MIL HTTP Error 404: Not Found
+WARN box 202701010TOR HTTP Error 404: Not Found
+WARN box 202701010UTA HTTP Error 404: Not Found
+WARN box 202701010WAS HTTP Error 404: Not Found
+filled 202701010DET from ESPN (Basketball Reference not posted yet)
+filled 202701010HOU from ESPN (Basketball Reference not posted yet)
+filled 202701010MIL from ESPN (Basketball Reference not posted yet)
+filled 202701010TOR from ESPN (Basketball Reference not posted yet)
+filled 202701010UTA from ESPN (Basketball Reference not posted yet)
+filled 202701010WAS from ESPN (Basketball Reference not posted yet)
+Basketball Reference 2027-01-01: 6 games
+new or changed box scores: 6
